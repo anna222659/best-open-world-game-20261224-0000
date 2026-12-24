@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windwright</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="game" aria-label="Windwright: an open island crossed on foot, by sail-cart and by kite-cape"></canvas>
+<div id="hud" hidden>
+  <section id="task"><div id="pips"></div><h2 id="task-title"></h2><p id="task-detail"></p><small id="task-way"></small></section>
+  <canvas id="compass" width="560" height="50"></canvas>
+  <div id="chart"><canvas id="minimap" width="200" height="200"></canvas><kbd>M</kbd></div>
+  <div id="dial"><canvas id="rose" width="120" height="120"></canvas><b id="speed"></b><span id="trim"></span><em>&#10022; <span id="feathers"></span></em></div>
+  <div id="keys"><kbd>F</kbd> sail-cart <kbd>Space</kbd> jump, again to glide <kbd>Shift</kbd> run</div>
+  <div id="effort"><i id="stamina"></i></div>
+  <div id="prompt" hidden><kbd>E</kbd> <span id="prompt-text"></span></div>
+  <div id="toast" role="status"></div><div id="banner"></div>
+  <section id="talk" hidden><h3 id="talk-name"></h3><p id="talk-text"></p><small><kbd>E</kbd> go on</small></section>
+</div>
+<section id="map" hidden><canvas id="map-canvas" width="900" height="900"></canvas><aside><h2>The Isle of Tarrow</h2><p>Click anywhere to set a marker: the red dots are your route, and petals show it on the ground.</p><p>Click a lit hearth &#9650; to travel there. Right-click clears the marker.</p><ul><li>&#9733; coloured: instrument awake</li><li>&#9733; pale: still silent</li><li>&#9678; updraft you can ride</li></ul><button id="map-close">Back to the road (M)</button></aside></section>
+<section id="title" class="screen"><h1>Windwright</h1><p>The wind has left the island. Five giant instruments can call it home.</p><div><button id="begin">Set out</button><button id="continue" hidden>Continue</button></div><small>WASD move &middot; mouse look &middot; Shift run &middot; Space jump and glide &middot; F sail-cart &middot; E use &middot; M map</small></section>
+<section id="pause" class="screen" hidden><h1>Resting</h1><p>WASD move or steer &middot; Mouse look &middot; Wheel zoom &middot; Shift run<br>Space jump, press again in the air to open or fold the kite-cape<br>F call, board or leave the sail-cart &middot; Space drifts while sailing<br>E talk and use &middot; M map &middot; N sound &middot; Esc pause</p><p>Sails pull best across the wind and hardly at all straight into it. Woken regions blow stronger and open updrafts.</p><div><button id="resume">Walk on</button></div></section>
+<section id="ending" class="screen" hidden><h1>The wind is home</h1><p id="ending-text"></p><div><button id="roam">Keep roaming</button></div></section>
+<div id="loading" class="screen"><h1>Windwright</h1><p>Raising the island&hellip;</p></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
